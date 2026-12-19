@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.0 - data re-verified 2026-11-17 (no code change)
+
+- No dated external claims in the skill; lane re-checked, no new
+  dedicated feedback-triage skill found. Themes config unchanged.
+- Tests re-run 2026-11-17: 32/32 green. No version bump.
+
 ## 0.1.0 - 2026-11-12
 
 First release.
