@@ -1,5 +1,8 @@
 # feedback-triage - measurements (2026-11-12)
 
+Re-verified 2026-11-17: no dated external claims; lane re-checked.
+Tests 32/32 green.
+
 ## Tests
 
 - Suite: `tests/test_feedback_triage.py`, 32 tests.
